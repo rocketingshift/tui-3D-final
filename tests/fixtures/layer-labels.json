@@ -1,0 +1,338 @@
+[
+{
+"t": 0.0,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 0.3,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 0.7,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 1.0,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 1.3,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 1.7,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 2.0,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 9.3,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 9.6,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 10.0,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 10.3,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 10.6,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 16.0,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 16.3,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 16.7,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 17.0,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 17.3,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 17.7,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 18.0,
+"carry": "crossbody",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 19.0,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 19.3,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 19.7,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 20.0,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 20.3,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 20.7,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 21.0,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 32.0,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 32.3,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 32.7,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 33.0,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 33.3,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 33.7,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 34.0,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 34.3,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 34.7,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 35.0,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 35.3,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 35.7,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 36.0,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 36.3,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 36.7,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 37.0,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 6.3,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 6.6,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 7.0,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "front"
+},
+{
+"t": 7.3,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "behind"
+},
+{
+"t": 7.6,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "behind"
+},
+{
+"t": 8.0,
+"carry": "shoulder",
+"side": "right",
+"right": "front",
+"left": "behind"
+}
+]
